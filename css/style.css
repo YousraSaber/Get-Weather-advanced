@@ -1,0 +1,128 @@
+.navbar {
+    background-color: #1E202B;
+    color: white;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 0;
+}
+.navbar-brand:hover{
+    color: white;
+}
+.navbar-nav .nav-link {
+    color: white;
+    font-size: 14px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    padding-inline: 20px;
+
+}
+
+.navbar-nav .nav-link:hover{
+    color: #009AD8;
+    border: 2px solid #009AD8;
+    border-radius: 20px;
+
+}
+.navbar-nav .nav-link.active {
+    color: #009AD8;
+    border: 2px solid #009AD8;
+    border-radius: 20px;
+    padding-inline: 20px;
+    font-size: 14px;
+
+}
+
+.navbar-title p {
+    font-size: 12px;
+}
+.main{
+    background-color: #1E202B;
+    padding-bottom: 30%;
+    position: relative;
+}
+.weather-content{
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 35%;
+    bottom: 0;
+}
+
+footer{
+    background-color: #262936;
+}
+.circle-icon{
+    width: 40px;
+    height: 40px;
+    background-color: #1E202B;
+    color: #009AD8;
+    transition: all 200ms;
+}
+.circle-icon:hover{
+    background-color:#009AD8;
+    color: white;
+}
+.footer-input p{
+    color: #BFC1C8;
+}
+.form-control{
+    background-color: #1E202B;
+    border: 0;
+    border-radius: 20px;
+    
+}
+.form-control::placeholder{
+    color: gray;
+}
+.form-control:focus{
+    background-color: #1E202B;
+    border: 0;
+    color: white;
+    border-radius: 20px;
+    
+}
+
+.input-group .btn{
+    background-color: #009AD8;
+    color: white;
+    border: none;
+border-radius: 10px;
+}
+.table .col-md-4{
+    color: #BFC1C8;
+}
+.table>:not(caption)>*>* {
+    padding: 0;
+}
+.table .heading{
+    padding: 10px;
+    background-color: #2C2F3D;
+}
+.table .item{
+    background-color: #323544;
+}
+.table .item .weather-deg{
+    font-size: 70px;
+    font-weight: bold;
+}
+.table .heading-2Day{
+    padding: 10px;
+    background-color: #222430;
+}
+.table .secDay{
+    background-color: #262936;
+}
+.table .heading-3Day{
+    padding: 10px;
+    background-color: #2C2F3D;
+}
+.table .thirDay{
+    background-color: #323544;
+}
+
+

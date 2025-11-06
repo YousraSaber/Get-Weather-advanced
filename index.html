@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+
+    <!-- style -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div>
+        <header>
+            <nav class="navbar navbar-expand-lg pb-4">
+                <div class="container p-4">
+                    <div class="navbar-logo d-flex column-gap-3">
+                        <div class="img-logo">
+                            <img src="./images/logo.png" class="w-100" alt="">
+                        </div>
+                        <div class="navbar-title d-flex flex-column">
+                            <a class="navbar-brand" href="#">Weather</a>
+                            <p class="text-white">tagline goes here </p>
+                        </div>
+                    </div>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                        <div class="navbar-nav ms-auto column-gap-5">
+                            <a class="nav-link  active" aria-current="page" href="#">Home</a>
+                            <a class="nav-link" href="#">News</a>
+                            <a class="nav-link" href="#">Live cameras</a>
+                            <a class="nav-link" href="#">Photos</a>
+                            <a class="nav-link " href="#">Contact</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <div class="main">
+            <div class="">
+                <img src="./images/banner.png" class="w-100" alt="" srcset="">
+            </div>
+        </div>
+        <div class="weather-content">
+            <div class="container">
+                <div class="search">
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control py-3" placeholder="Find your location..."
+                            aria-label="Recipient’s username" aria-describedby="button-addon2">
+                        <button class="btn btn-outline-secondary px-5" type="button" id="button-addon2">Find</button>
+                    </div>
+                </div>
+                <div class="table">
+                    <div class="container ">
+                        <div class="row ">
+                            <div class="col-md-4">
+                                <div class="heading d-flex">
+                                    <div class="day" id="day">
+                                        <!-- Thursday -->
+                                    </div>
+                                    <div class="date ms-auto" id="date">
+                                        <!-- 30October -->
+                                    </div>
+                                </div>
+                                <div class="item p-4">
+                                    <div class="city py-3 fs-5" id="city">
+                                        <!-- city -->
+                                    </div>
+                                    <div class="weather">
+                                        <div class="weather-deg text-white" id="temp_c">
+                                            <!-- temp -->
+                                        </div>
+                                        <img class="weather-icon" id="weatherIcon" src="" alt="">
+                                    </div>
+                                    <div class="weather-status py-2 text-primary" id="weatherStatus">
+                                        <!-- Partly Cloudy -->
+                                    </div>
+                                    <span class="me-2 text-white" id="precip_mm">
+                                        <!-- 20% -->
+                                    </span>
+                                    <span class="me-2 text-white" id="wind_kph">
+                                        <!-- 18km/h -->
+                                    </span>
+                                    <span class="me-2 text-white" id="wind_dir">
+                                        <!-- East -->
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 secDay text-center">
+                                <div class="heading-2Day">
+                                    <div class="day-2Day" id="day2">
+                                        <!-- Friday -->
+                                    </div>
+                                </div>
+                                <div class="item-2Day mt-5">
+                                    <div class="weather-2Day">
+                                        <img class="weather-icon-2Day pb-2" id="weatherIcon2" src="" alt="">
+                                        <div class="weather-deg-2Day" id="maxtemp_c2">
+                                            <!-- 31<sup>o</sup>C -->
+                                        </div>
+                                        <small class=".small-2Day" id="mintemp_c2">
+                                            <!-- 19.9<sup>o</sup> -->
+                                        </small>
+                                    </div>
+                                    <div class="weather-status-2Day text-primary pt-2" id="weatherStatus2">
+                                        <!-- Sunny -->
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 thirDay text-center">
+                                <div class="heading-3Day">
+                                    <div class="day-3Day" id="day3">
+                                        <!-- Saturday -->
+                                    </div>
+                                </div>
+                                <div class="item-3Day mt-5">
+                                    <div class="weather-3Day">
+                                        <img class="weather-icon-3Day pb-2" id="weatherIcon3" src="" alt="">
+                                        <div class="weather-deg-3Day" id="maxtemp_c3" >
+                                            <!-- 31<sup>o</sup>C -->
+                                        </div>
+                                        <small class=".small-3Day" id="mintemp_c3">
+                                            <!-- 20.2<sup>o</sup> -->
+                                        </small>
+                                    </div>
+                                    <div class="weather-status-2Day text-primary pt-2" id="weatherStatus3">
+                                        <!-- Partly Cloudy -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <div class="footer-input">
+                <div class="container">
+                    <div class="row py-5">
+                        <div class="col-md-8">
+                            <div class="input-group mb-3">
+                                <input type="text" class="form-control py-3"
+                                    placeholder="Enter your email to subscribe..." aria-label="Recipient’s username"
+                                    aria-describedby="button-addon3">
+                                <button class="btn btn-outline-secondary" type="button"
+                                    id="button-addon3">Subscribe</button>
+                            </div>
+                            <p class="pt-3 pb-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved
+                            </p>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="icons">
+                                <div class="container">
+                                    <div class="row g-0 ms-5">
+                                        <div class="col-md-2 d-flex justify-content-center">
+                                            <div
+                                                class="circle-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                <i class="fa-brands fa-facebook-f"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-2 d-flex justify-content-center">
+                                            <div
+                                                class="circle-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                <i class="fa-brands fa-twitter"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-2 d-flex justify-content-center">
+                                            <div
+                                                class="circle-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                <i class="fa-brands fa-google-plus-g"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-2 d-flex justify-content-center">
+                                            <div
+                                                class="circle-icon d-flex justify-content-center align-items-center rounded-circle">
+                                                <i class="fa-brands fa-pinterest"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
